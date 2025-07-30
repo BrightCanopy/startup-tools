@@ -48,3 +48,4 @@ Helpful folks have pointed me to other lists already out there. Here are the one
  - [PBWorks List](http://startuptools.pbworks.com/w/page/17974963/FrontPage) ~700 entries
  - [+300 Awesome Free Things for Entrepreneurs and Startups](https://medium.com/everything-about-startups-and-entrepreneurship/300-awesome-free-things-e07b3cd5fd5b) ~300 entries
  - [Hacker Toolbox](http://www.hackertoolbox.com/) - A collection of tools, and a place to put out the call for a specific tool
+ - [AI For Developers](https://aifordevelopers.org) - Every AI DevTools
