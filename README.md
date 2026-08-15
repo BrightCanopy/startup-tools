@@ -32,6 +32,7 @@ I have either used, or know someone who has used each of the services with great
  - [Zapier](https://zapier.com/) - Quick and easy API integration for stitching together MVPs or even production services.
 
 ## Things I have not used but which look useful
+ - [IdeaHunter](https://ideahunter.today/) - AI research tool for finding demand-backed startup and micro-SaaS ideas with buyer pain, market evidence, MVP scope, and monetization paths.
  - [Paddle](https://www.paddle.com) - Checkout + Tools "Everything you need to sell & manage apps and content." 
  - [SalesIntelligent](https://SalesIntelligent.com) - Sales prospecting automation software. Useful for finding contacts within companies. 
  - [Survata](https://www.survata.com/) - Online surveys sent through their own network of content publishers. Useful to validate an idea. 
