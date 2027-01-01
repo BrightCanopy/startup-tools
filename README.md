@@ -1,6 +1,7 @@
 # Startup Tools
 
 ## Everything you need to build, measure and learn, so your idea can thrive and grow.
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 This is a curated list of products and services specifically useful to startups and bootstrappers.
 
