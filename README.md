@@ -42,6 +42,7 @@ I have either used, or know someone who has used each of the services with great
 
 Helpful folks have pointed me to other lists already out there. Here are the ones I know about.
  - [Startup Care Package](http://startups.paddle.com/) - From the folks at [Paddle](https://paddle.com) This is not just a list, but a whole package of discounts on things like [Digital Ocean](https://www.digitalocean.com) and [Zapier](https://zapier.com)
+ - [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory of 90+ white-label SaaS platforms for agencies with wholesale pricing and a free reseller margin calculator.
  - [HN Tools of The Trade, 2014 Edition](https://github.com/cjbarber/ToolsOfTheTrade) ~700 entries
  - [Steve Blank's List](http://steveblank.com/tools-and-blogs-for-entrepreneurs/) mostly information and groups 
  - [Inc's List](http://www.inc.com/jeff-haden/60-great-tools-and-resources-for-entrepreneurs-and-startups.html) ~30 entries
